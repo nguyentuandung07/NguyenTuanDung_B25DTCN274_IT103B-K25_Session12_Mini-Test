@@ -37,7 +37,6 @@ let products = [
 ];
 
 // Câu 1:
-
 const productFilter = (products) => {
   return products
     .filter((product) => product["inStock"])
@@ -46,7 +45,6 @@ const productFilter = (products) => {
 console.log(productFilter(products));
 
 // Câu 2:
-
 const productFind = (products, keyword) => {
   return products
     .filter((product) => product["category"] === keyword)
@@ -55,7 +53,6 @@ const productFind = (products, keyword) => {
 console.log(productFind(products, "Phụ kiện"));
 
 // Câu 3:
-
 const productReduce = (products) => {
   return products
     .filter((product) => product["inStock"])
